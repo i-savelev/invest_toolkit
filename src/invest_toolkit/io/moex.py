@@ -44,7 +44,7 @@ def all_instruments_info() -> pd.DataFrame:
 
         try:
             # Выполняем запрос
-            response = requests.get(url, params=params, timeout=10)
+            response = requests.get(url, params=params, timeout=10, verify=False)
             response.raise_for_status()
             data = response.json()
             Logger.debug(f"Запрос к {url} выполнен успешно. Статус: {response.status_code}")

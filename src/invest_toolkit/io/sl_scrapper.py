@@ -750,5 +750,5 @@ if __name__ == "__main__":
         min_delay=4,
         max_delay=8,
         save_directory=r"./support_files/scrapper_reports",
-        tickers=['ABIO']
+        # tickers=['ABIO']
     )
